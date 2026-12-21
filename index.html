@@ -1,0 +1,123 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WhatsApp Link Generator + Chat Button — Free wa.me Link Maker | Husain Raza Web</title>
+<meta name="description" content="Free WhatsApp link generator: create a wa.me click-to-chat link with a pre-filled message and a floating chat button for your website. No sign-up, no API key.">
+<link rel="canonical" href="https://github.com/Husainraza112233/whatsapp-link-chat-button-generator">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "WhatsApp Link + Chat-Button Generator", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Husain Raza", "url": "https://husainrazaweb.com"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a WhatsApp link (wa.me link)?", "acceptedAnswer": {"@type": "Answer", "text": "A WhatsApp link is a short URL in the form https://wa.me/15551234567?text=Hello that opens a chat with your number in WhatsApp, with a message already typed for the visitor. The number must be in full international format \u2014 country code first, digits only, no plus sign, spaces, brackets or leading zero. Anyone who taps the link on a phone lands straight in your chat; on desktop it opens WhatsApp Web or the desktop app."}}, {"@type": "Question", "name": "How do I create a WhatsApp chat button for my website?", "acceptedAnswer": {"@type": "Answer", "text": "Enter your WhatsApp number, choose a pre-filled message, pick the button label, colour and corner, then copy the embed code this generator creates and paste it just before the closing body tag of your website. The button floats on every page, opens your wa.me link in a new tab, and needs no plugin, no API key and no monthly fee. Test it on your own phone before you publish."}}, {"@type": "Question", "name": "Why does my wa.me link say the phone number is invalid?", "acceptedAnswer": {"@type": "Answer", "text": "Almost always the number format. Remove the + sign, spaces, dashes and brackets, drop the leading 0 of your local number, and put your country code in front \u2014 for example a Lahore number 0325 4127185 becomes 923254127185, and a US number (555) 123-4567 becomes 15551234567. This generator cleans the number for you and warns you when the digit count looks wrong for an international number."}}, {"@type": "Question", "name": "Can the pre-filled message include a product and price?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, and it should. A message like 'Hi, I want to order the Blue Kurta (PKR 4,999) \u2014 please confirm delivery' tells you exactly what the customer wants before you reply, which saves three back-and-forth messages. Use the order, quote, booking and support templates in this tool, edit the wording, and keep it under about 300 characters so it stays easy to send."}}, {"@type": "Question", "name": "Is a WhatsApp chat button free, and does it need the WhatsApp Business API?", "acceptedAnswer": {"@type": "Answer", "text": "The button and link are completely free and need no API. They simply open a normal chat on your existing WhatsApp or WhatsApp Business number, so there are no per-message charges from Meta. The paid WhatsApp Business API is only needed later if you want automated replies, chatbots or bulk template messages \u2014 a click-to-chat button is the right first step for most small businesses."}}, {"@type": "Question", "name": "Where should I put my WhatsApp link besides my website?", "acceptedAnswer": {"@type": "Answer", "text": "Everywhere a customer might decide: your Instagram and Facebook bio, Google Business Profile, email signature, invoices, packaging QR codes, and the end of every product page or ad. One link, one pre-filled message per place \u2014 use a different template for ads than for your website so you can tell where each enquiry came from just by reading the first message."}}]}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#071426;color:#eef2f7;line-height:1.6}
+.wrap{max-width:1080px;margin:auto;padding:28px 20px 60px}h1{font-size:clamp(30px,5vw,48px);line-height:1.15;margin:10px 0}h2{margin-top:38px;color:#f2c14e}a{color:#f2c14e}
+.badge{display:inline-block;border:2px solid #f2c14e;color:#f2c14e;border-radius:999px;padding:4px 16px;font-weight:700;font-size:13px;letter-spacing:1px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}@media(max-width:820px){.grid{grid-template-columns:1fr}}
+.card{background:#0b1e38;border:1px solid #1d3a63;border-radius:18px;padding:22px}label{display:block;font-weight:600;margin:14px 0 6px}
+input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid #1d3a63;background:#071426;color:#eef2f7;font:inherit}
+textarea{min-height:96px}small{color:#9fb2c9}button{cursor:pointer;border:0;border-radius:12px;padding:13px 20px;font-weight:800;font-size:16px}
+.gold{background:#f2c14e;color:#071426}.green{background:#25d366;color:#052e16}.ghost{background:transparent;border:2px solid #f2c14e;color:#f2c14e}
+pre{white-space:pre-wrap;word-break:break-all;background:#04101f;border:1px solid #1d3a63;border-radius:12px;padding:16px;min-height:120px;font-size:14px}
+.score{font-size:44px;font-weight:900;color:#f2c14e}details{background:#0b1e38;border:1px solid #1d3a63;border-radius:12px;padding:14px 18px;margin:10px 0}summary{font-weight:700;cursor:pointer}
+.cta{text-align:center;background:#0b1e38;border:2px solid #f2c14e;border-radius:18px;padding:28px;margin-top:40px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:560px){.row{grid-template-columns:1fr}}
+#previewBox{position:relative;background:#04101f;border:1px dashed #1d3a63;border-radius:12px;min-height:170px;padding:16px;overflow:hidden}
+#previewBtn{position:absolute;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+#previewBubble{position:absolute;bottom:76px;background:#fff;color:#111;border-radius:12px;padding:10px 14px;max-width:260px;font-size:14px}
+</style></head><body><div class="wrap">
+<span class="badge">FREE WHATSAPP TOOL · INTERNATIONAL</span>
+<h1>WhatsApp Link + Chat-Button Generator</h1><p>Create a <strong>wa.me click-to-chat link</strong> with a pre-filled message — and a floating <strong>WhatsApp chat button</strong> for your website — in seconds. Free, no sign-up, no API key, runs in your browser.</p>
+<div class="grid"><div class="card">
+<label>Business name</label><input id="biz" value="Bright Dental Studio">
+<label>WhatsApp number (with country code)</label><input id="phone" value="+1 (555) 123-4567" inputmode="tel">
+<small id="phoneHint"></small>
+<div class="row"><div><label>Message template</label><select id="template">
+<option value="general">General enquiry</option><option value="quote">Ask for a quote</option>
+<option value="order">Order a product</option><option value="booking">Book an appointment</option>
+<option value="support">Support question</option><option value="custom">Write my own</option></select></div>
+<div><label>Currency</label><select id="currency"><option value="USD">USD ($)</option><option value="PKR">PKR (Rs)</option></select></div></div>
+<div class="row"><div><label>Product / service (optional)</label><input id="product" value="Teeth Cleaning"></div>
+<div><label>Price (optional)</label><input id="price" type="number" min="0" value="89"></div></div>
+<label>Pre-filled message (editable)</label><textarea id="message"></textarea>
+<small><span id="charCount">0</span> characters — under 300 sends best.</small>
+<div class="row"><div><label>Button label</label><input id="label" value="Chat on WhatsApp"></div>
+<div><label>Button position</label><select id="pos"><option value="right">Bottom right</option><option value="left">Bottom left</option></select></div></div>
+<div class="row"><div><label>Button colour</label><select id="color">
+<option value="#25d366">WhatsApp green</option><option value="#128c7e">WhatsApp teal</option>
+<option value="#f2c14e">Gold</option><option value="#071426">Navy</option></select></div>
+<div><label>Greeting bubble (optional)</label><input id="bubble" value="Hi! Questions? Chat with us 👋"></div></div>
+<p><small>Everything updates live. Nothing leaves your browser — no sign-up, no API key.</small></p>
+</div><div class="card">
+<div>Link readiness</div><div class="score" id="score">0%</div><p id="tips"></p>
+<h3>Your WhatsApp link</h3><pre id="linkOut"></pre>
+<p><button class="gold" onclick="copyText('linkOut')">Copy link</button>
+<a id="testBtn" href="#" target="_blank" rel="noopener"><button class="green" type="button">Test this link</button></a></p>
+<h3>Live button preview</h3>
+<div id="previewBox"><small>Your website page…</small><div id="previewBubble"></div><a id="previewBtn" href="#" target="_blank" rel="noopener"></a></div>
+<h3>Chat-button embed code</h3><pre id="embedOut"></pre>
+<p><button class="gold" onclick="copyText('embedOut')">Copy embed code</button>
+<button class="ghost" onclick="downloadEmbed()">Download .html</button></p>
+<p id="msg"></p>
+</div></div>
+
+<h2>Why a WhatsApp link beats a contact form</h2>
+<p>For an international business — a dental clinic in Austin, a boutique in London, a consultant in Dubai — WhatsApp is where enquiries actually happen, especially from mobile ads and Google searches. Prices on this page are shown in USD; the Pakistan version uses PKR examples and +92 numbers.</p>
+<p>A contact form asks a visitor to type their name, email and question, then wait — and most never hear back the same day. A WhatsApp link removes every step: one tap, the message is already written, and the conversation starts where your customer already spends their day. That is why click-to-chat buttons consistently out-convert forms for clinics, clothing brands, restaurants, real-estate agents and local services. The link itself is just a URL, so it works in an Instagram bio, a Google Business Profile, an email signature, a QR code on packaging, or an ad — and the floating chat button puts it on every page of your website without a plugin or a monthly subscription.</p>
+<h2>How to use this generator</h2>
+<p>Enter your business name and your WhatsApp number in full international format — country code first, for example +1 555 123 4567 for a US business. This tool strips the plus sign, spaces and brackets for you and warns you if the digit count looks wrong. Pick a message template: general enquiry, quote, product order, appointment booking or support. Add a product and price (for example a $89 teeth cleaning or a $150 landing page) and the message updates with the details already filled in, so the first message you receive tells you exactly what the customer wants. Then choose the button label, corner and colour, add a short greeting bubble if you like, copy the link for your social profiles, and paste the embed code just before the closing body tag of your site. Always tap <em>Test this link</em> on your own phone before publishing.</p>
+<h2>Getting the number format right</h2>
+<p>Nine out of ten broken wa.me links fail on format, not technology. WhatsApp wants digits only: no +, no spaces, no dashes, no brackets, and no leading zero from your local number. A US number written (555) 123-4567 becomes 15551234567; a UK mobile 07123 456789 becomes 447123456789. If WhatsApp says the number is invalid, check the country code first, then count the digits — most international numbers are 10 to 15 digits including the country code. Use a number that actually has WhatsApp installed and that someone checks during business hours; a chat button that nobody answers is worse than no button, because the customer has already decided to buy.</p>
+<h2>Honest limits</h2>
+<p>This generator creates the link and the button; it does not send messages for you and it is not the WhatsApp Business API. There are no automated replies, no chatbots and no bulk messaging here — customers message you, and you (or your team) reply on your normal WhatsApp or WhatsApp Business app, free of per-message charges. If you later need automation — instant replies, order confirmations, abandoned-cart follow-ups — that is an API project on your own Meta/WhatsApp number, and it should be built properly so your number never gets restricted. Start with the free button, measure how many chats it brings, then automate what is already working.</p>
+<h2>Frequently asked questions</h2><details><summary>What is a WhatsApp link (wa.me link)?</summary><p>A WhatsApp link is a short URL in the form https://wa.me/15551234567?text=Hello that opens a chat with your number in WhatsApp, with a message already typed for the visitor. The number must be in full international format — country code first, digits only, no plus sign, spaces, brackets or leading zero. Anyone who taps the link on a phone lands straight in your chat; on desktop it opens WhatsApp Web or the desktop app.</p></details><details><summary>How do I create a WhatsApp chat button for my website?</summary><p>Enter your WhatsApp number, choose a pre-filled message, pick the button label, colour and corner, then copy the embed code this generator creates and paste it just before the closing body tag of your website. The button floats on every page, opens your wa.me link in a new tab, and needs no plugin, no API key and no monthly fee. Test it on your own phone before you publish.</p></details><details><summary>Why does my wa.me link say the phone number is invalid?</summary><p>Almost always the number format. Remove the + sign, spaces, dashes and brackets, drop the leading 0 of your local number, and put your country code in front — for example a Lahore number 0325 4127185 becomes 923254127185, and a US number (555) 123-4567 becomes 15551234567. This generator cleans the number for you and warns you when the digit count looks wrong for an international number.</p></details><details><summary>Can the pre-filled message include a product and price?</summary><p>Yes, and it should. A message like 'Hi, I want to order the Blue Kurta (PKR 4,999) — please confirm delivery' tells you exactly what the customer wants before you reply, which saves three back-and-forth messages. Use the order, quote, booking and support templates in this tool, edit the wording, and keep it under about 300 characters so it stays easy to send.</p></details><details><summary>Is a WhatsApp chat button free, and does it need the WhatsApp Business API?</summary><p>The button and link are completely free and need no API. They simply open a normal chat on your existing WhatsApp or WhatsApp Business number, so there are no per-message charges from Meta. The paid WhatsApp Business API is only needed later if you want automated replies, chatbots or bulk template messages — a click-to-chat button is the right first step for most small businesses.</p></details><details><summary>Where should I put my WhatsApp link besides my website?</summary><p>Everywhere a customer might decide: your Instagram and Facebook bio, Google Business Profile, email signature, invoices, packaging QR codes, and the end of every product page or ad. One link, one pre-filled message per place — use a different template for ads than for your website so you can tell where each enquiry came from just by reading the first message.</p></details>
+<div class="cta"><h2>Want this done for your website?</h2>
+<p>WhatsApp chat button, order form, AI chatbot or a complete website that turns visitors into WhatsApp chats. Get an exact quote, no obligation.</p>
+<p><a href="https://wa.me/923254127185?text=Hi%20Husain%2C%20I%20used%20your%20WhatsApp%20link%20generator%20and%20want%20a%20quote"><button class="green">Get an exact quote on WhatsApp</button></a></p>
+<p><small>By Husain Raza — husainrazaweb.com · <a href="pakistan/">Pakistan (PKR) version</a></small></p></div>
+</div><script>
+const $=id=>document.getElementById(id);
+const DEFAULT_CUR="USD";const DEFAULT_CC="";
+function cleanPhone(){let d=$('phone').value.replace(/\D/g,'');if(d.startsWith('00'))d=d.slice(2);if(d.startsWith('0'))d=DEFAULT_CC+d.slice(1);return d}
+function money(){const p=parseFloat($('price').value);if(!p||p<=0)return '';
+ return $('currency').value==='PKR'?('PKR '+p.toLocaleString('en-PK')):('$'+p.toLocaleString('en-US'))}
+function templateText(){const biz=$('biz').value.trim()||'there',prod=$('product').value.trim(),pr=money();
+ const item=prod?(prod+(pr?' ('+pr+')':'')):'';
+ switch($('template').value){
+  case 'quote':return 'Hi '+biz+', I found you online and want a quote'+(item?' for '+item:'')+'. Please share price and details.';
+  case 'order':return 'Hi '+biz+', I want to order '+(item||'a product')+'. Please confirm availability, delivery charges and time.';
+  case 'booking':return 'Hi '+biz+', I want to book an appointment'+(item?' for '+item:'')+'. What times are available?';
+  case 'support':return 'Hi '+biz+', I need help with '+(item||'my order')+'. Can you please guide me?';
+  default:return 'Hi '+biz+', I saw your website and have a question'+(item?' about '+item:'')+'.';}}
+function applyTemplate(){if($('template').value!=='custom')$('message').value=templateText();render()}
+function buildLink(){const d=cleanPhone(),m=$('message').value.trim();
+ return 'https://wa.me/'+d+(m?('?text='+encodeURIComponent(m)):'')}
+function buildEmbed(link){const pos=$('pos').value,color=$('color').value,label=$('label').value.trim()||'Chat on WhatsApp';
+ const dark=(color==='#f2c14e');const bubble=$('bubble').value.trim();
+ const bubbleHtml=bubble?('<div style="position:fixed;'+pos+':20px;bottom:86px;background:#fff;color:#111;padding:10px 14px;border-radius:12px;box-shadow:0 4px 16px rgba(0,0,0,.25);font:14px system-ui,sans-serif;z-index:9998;max-width:260px">'+bubble.replace(/</g,'&lt;')+'</div>'):'';
+ return '<!-- WhatsApp chat button by Husain Raza Web -->\n'+bubbleHtml+(bubbleHtml?'\n':'')
+ +'<a href="'+link+'" target="_blank" rel="noopener" aria-label="'+label.replace(/"/g,'&quot;')+'" style="position:fixed;'+pos+':20px;bottom:20px;z-index:9999;background:'+color+';color:'+(dark?'#071426':'#fff')+';padding:13px 20px;border-radius:999px;font:700 16px system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.35)">'+label.replace(/</g,'&lt;')+'</a>'}
+function render(){const d=cleanPhone(),link=buildLink(),msg=$('message').value.trim();
+ $('linkOut').textContent=d?link:'Enter your WhatsApp number…';
+ $('embedOut').textContent=buildEmbed(link);
+ $('testBtn').href=link;$('charCount').textContent=msg.length;
+ const valid=d.length>=10&&d.length<=15;
+ $('phoneHint').textContent=d?('Cleaned number: '+d+' ('+d.length+' digits'+(valid?', looks valid':', check country code')+')'):'';
+ const btn=$('previewBtn');btn.href=link;btn.textContent=$('label').value.trim()||'Chat on WhatsApp';
+ btn.style.background=$('color').value;btn.style.color=($('color').value==='#f2c14e')?'#071426':'#fff';
+ btn.style.left=$('pos').value==='left'?'16px':'auto';btn.style.right=$('pos').value==='right'?'16px':'auto';
+ const bub=$('previewBubble');bub.textContent=$('bubble').value.trim();bub.style.display=bub.textContent?'block':'none';
+ bub.style.left=$('pos').value==='left'?'16px':'auto';bub.style.right=$('pos').value==='right'?'16px':'auto';
+ let score=0,tips=[];
+ if($('biz').value.trim())score+=15;else tips.push('add your business name');
+ if(valid)score+=35;else tips.push('enter a full international number (10–15 digits)');
+ if(msg.length>=20&&msg.length<=300)score+=25;else tips.push('write a pre-filled message of 20–300 characters');
+ if($('label').value.trim())score+=15;else tips.push('add a button label');
+ if($('bubble').value.trim())score+=10;else tips.push('add a greeting bubble (optional)');
+ $('score').textContent=score+'%';
+ $('tips').textContent=tips.length?('To improve: '+tips.join('; ')+'.'):'Ready — copy the link or paste the embed code before </body>.';
+ return link}
+function copyText(id){navigator.clipboard.writeText($(id).textContent).then(()=>$('msg').textContent='Copied. '+(id==='linkOut'?'Paste it in your bio, profile or ad.':'Paste it just before </body> on your website.'))}
+function downloadEmbed(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('embedOut').textContent+'\n'],{type:'text/html'}));a.download='whatsapp-chat-button.html';a.click();$('msg').textContent='Downloaded whatsapp-chat-button.html'}
+$('currency').value=DEFAULT_CUR;
+['biz','product','price','currency'].forEach(id=>$(id).addEventListener('input',applyTemplate));
+$('template').addEventListener('change',applyTemplate);
+['phone','message','label','pos','color','bubble'].forEach(id=>$(id).addEventListener('input',render));
+applyTemplate();
+</script></body></html>
